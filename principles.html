@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Principles — USeOF Ai / The Ethical AI Manifesto</title>
+  <meta name="description" content="The USeOF Ai principles: ethical AI stances, common-good rules, and development guardrails. The lines we will not cross." />
+  <meta name="keywords" content="AI ethics, AI manifesto, AI principles, common good AI, AI guardrails, ethical AI" />
+  <link rel="canonical" href="https://useof.ai/principles.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Principles — USeOF Ai / The Ethical AI Manifesto" />
+  <meta property="og:description" content="The lines we will not cross. Eight principles for Human + AI work." />
+  <meta property="og:image" content="assets/useof.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/useof.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="cosmic-canvas"></canvas>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="USeOF Ai home">
+        <img src="assets/useof.png" alt="USeOF Ai logo" class="nav__logo" />
+        <span class="nav__name">USeOF<span> Ai</span></span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learn.html">Learn</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="lab.html">Lab</a>
+        <a href="resources.html">Resources</a>
+        <a href="principles.html">Principles</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <div class="breadcrumb" data-reveal>
+            <a href="index.html">USeOF Ai</a> <span>/</span> Principles
+          </div>
+          <div class="eyebrow" data-reveal data-reveal-delay="1">Manifesto · Public Commitment</div>
+          <h1 data-reveal data-reveal-delay="2">The lines we <span class="gradient-text">will not cross</span>.</h1>
+          <p class="page-hero__sub" data-reveal data-reveal-delay="3">
+            Eight principles that govern everything we build, teach, and recommend. They are not
+            aspirations. They are constraints — written down, in public, so you can hold us to
+            them. When a tool, a client, or an opportunity conflicts with one of these, we walk.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MANIFESTO ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 3rem;" data-reveal>
+
+          <div class="principle">
+            <div class="principle__num">01</div>
+            <div>
+              <div class="principle__title">The human is always the author.</div>
+              <div class="principle__body">
+                <p>
+                  Every output that ships under a human byline — essay, code, design, decision —
+                  must have a human who has read it, understood it, and would defend it in a room
+                  without the model present. AI assists. AI does not author.
+                </p>
+                <p>
+                  In practice this means: no copy-paste from model output into published work
+                  without review. No "the AI said so" as an excuse. If you cannot explain the
+                  output, you do not ship the output.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">02</div>
+            <div>
+              <div class="principle__title">Disclosure is mandatory.</div>
+              <div class="principle__body">
+                <p>
+                  Synthesized voice, synthesized image, synthesized text presented as a person's
+                  own — all disclosed. Always. The right to know what is real is not negotiable,
+                  and it is not a feature we will let markets erode.
+                </p>
+                <p>
+                  This rule applies to us, to our clients, and to anyone using our templates and
+                  prompt packs. The license requires it.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">03</div>
+            <div>
+              <div class="principle__title">Common-good over market share.</div>
+              <div class="principle__body">
+                <p>
+                  We will turn down work, money, and partnerships that contradict the common-good
+                  brief. Growth at the cost of integrity is not growth. It is decay with a
+                  positive cash-flow statement.
+                </p>
+                <p>
+                  This is not a marketing line. It has cost us clients. It will cost us more. We
+                  consider that a feature, not a bug.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">04</div>
+            <div>
+              <div class="principle__title">No surveillance. No manipulation.</div>
+              <div class="principle__body">
+                <p>
+                  We do not build tools whose primary function is to monitor, profile, or
+                  manipulate people without their informed consent. We do not contribute to
+                  recommender systems designed to exploit attention. We do not ship dark patterns,
+                  even when asked nicely.
+                </p>
+                <p>
+                  If a client brief requires any of the above, we end the conversation early. The
+                  cost of saying yes is paid by someone who did not get to opt in.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">05</div>
+            <div>
+              <div class="principle__title">Reversibility over cleverness.</div>
+              <div class="principle__body">
+                <p>
+                  Every AI-mediated action we ship has an undo. Every automated decision has a
+                  human override. Every irreversible action — firing, denying credit, denying
+                  care — stays human by design, no exceptions.
+                </p>
+                <p>
+                  Models are wrong in novel ways. Designing as if they will be wrong is the only
+                  honest engineering posture.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">06</div>
+            <div>
+              <div class="principle__title">Open by default.</div>
+              <div class="principle__body">
+                <p>
+                  Prompts, principles, frameworks, and code are published openly whenever
+                  legally and ethically possible. Trade secrets are for arms dealers. We are not
+                  arms dealers.
+                </p>
+                <p>
+                  When we cannot publish — for client confidentiality or safety reasons — we say
+                  so publicly, with the reason. Opaque silence is a choice. We choose against it.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">07</div>
+            <div>
+              <div class="principle__title">Skills must stay portable.</div>
+              <div class="principle__body">
+                <p>
+                  We teach skills that work across vendors, across model generations, across
+                  platforms. We do not optimize for any one company's API or any one product's
+                  UI — because that company's product roadmap is not your career.
+                </p>
+                <p>
+                  If a tutorial only works inside a single closed product, it is marketing, not
+                  education. We don't publish marketing in the Learn Hub.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principle">
+            <div class="principle__num">08</div>
+            <div>
+              <div class="principle__title">Elevation is the exit.</div>
+              <div class="principle__body">
+                <p>
+                  The end-state of every workflow we ship is not "faster." It is "more human."
+                  More time for craft. More time for care. More time for the slow, irreplaceable
+                  work that no model can fake.
+                </p>
+                <p>
+                  If a tool we ship saves you time and you spend that time on more of the same
+                  shallow work, we failed. The KPI is not throughput. The KPI is what you do with
+                  the reclaimed hours.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GUARDRAILS BLOCK ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">Development Guardrails</div>
+          <h2>Three checks before any line of code ships.</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="glass glass--hover card" data-reveal>
+            <span class="card__tag">/ CHECK 01</span>
+            <div class="card__title">The Reversibility Check</div>
+            <p>Can the user undo this in one click? If no, redesign. Irreversible automated actions are forbidden by default.</p>
+          </article>
+          <article class="glass glass--hover card" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ CHECK 02</span>
+            <div class="card__title">The Disclosure Check</div>
+            <p>Does the user know an AI is involved, and where? If no, add the notice. Opaque AI is unethical AI.</p>
+          </article>
+          <article class="glass glass--hover card" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ CHECK 03</span>
+            <div class="card__title">The Fallback Check</div>
+            <p>If the model is down, wrong, or hallucinating — does the human still have a path to the right answer? If no, build one.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 3rem; text-align: center;" data-reveal>
+          <h2 style="margin-bottom: 1rem;">Disagree with one of these?</h2>
+          <p class="lead" style="max-width: 620px; margin: 0 auto 2rem;">
+            Good. Principles that survive only inside an echo chamber are not principles. Bring
+            your disagreement to the Connect channel — we read every message.
+          </p>
+          <div class="hero__cta" style="justify-content: center;">
+            <a href="connect.html" class="btn btn--primary">Open A Channel <span class="arrow">→</span></a>
+            <a href="about.html" class="btn btn--ghost">Re-Read The Mission <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__tagline">Innovate. Optimize. Elevate.</div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <img src="assets/useof.png" alt="USeOF Ai logo" />
+            <span class="nav__name">USeOF<span> Ai</span></span>
+          </div>
+          <p style="color: var(--c-text-mute); font-size: 0.9rem;">
+            A bio-neural hub for the Human + AI century. We build, teach, and defend the cognitive
+            infrastructure that lets ordinary people steer extraordinary intelligence toward the
+            common-good.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Network</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learn.html">Learn</a>
+          <a href="toolkit.html">Toolkit</a>
+        </div>
+        <div class="footer__col">
+          <h4>Engage</h4>
+          <a href="lab.html">Lab</a>
+          <a href="resources.html">Resources</a>
+          <a href="principles.html">Principles</a>
+          <a href="connect.html">Connect</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> USeOF Ai — Built for the common-good.</span>
+        <span>BIO-NEURAL INTERFACE v2.050 // STATUS: ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

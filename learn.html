@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn Hub — USeOF Ai / Prompting · Tools · Workflows · Strategy</title>
+  <meta name="description" content="The USeOF Ai Learn Hub: tutorials and skill tracks across Prompting, Tools, Workflows, and Strategy. Built for the Human + AI century." />
+  <meta name="keywords" content="learn AI, AI tutorials, prompting, AI tools, AI workflows, AI strategy, skill tracks" />
+  <link rel="canonical" href="https://useof.ai/learn.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Learn Hub — USeOF Ai" />
+  <meta property="og:description" content="Prompting · Tools · Workflows · Strategy — four skill tracks for the Human + AI operator." />
+  <meta property="og:image" content="assets/useof.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/useof.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="cosmic-canvas"></canvas>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="USeOF Ai home">
+        <img src="assets/useof.png" alt="USeOF Ai logo" class="nav__logo" />
+        <span class="nav__name">USeOF<span> Ai</span></span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learn.html">Learn</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="lab.html">Lab</a>
+        <a href="resources.html">Resources</a>
+        <a href="principles.html">Principles</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <div class="breadcrumb" data-reveal>
+            <a href="index.html">USeOF Ai</a> <span>/</span> Learn Hub
+          </div>
+          <div class="eyebrow" data-reveal data-reveal-delay="1">Skill Tracks · Open Access</div>
+          <h1 data-reveal data-reveal-delay="2">Learn the <span class="gradient-text">craft</span>.</h1>
+          <p class="page-hero__sub" data-reveal data-reveal-delay="3">
+            Four tracks. Twelve core tutorials each. Built to take you from "I've heard of AI" to
+            "I ship Human + AI work that compounds." Free to read. Free to share. Free to remix
+            for the common-good.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FILTER + GRID ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="filter-bar" data-filter-group data-filter-target="#tutorial-grid" data-reveal>
+          <button class="active" data-filter="all">All Tracks</button>
+          <button data-filter="prompting">Prompting</button>
+          <button data-filter="tools">Tools</button>
+          <button data-filter="workflows">Workflows</button>
+          <button data-filter="strategy">Strategy</button>
+        </div>
+
+        <div class="grid grid-3" id="tutorial-grid">
+          <!-- PROMPTING -->
+          <article class="glass glass--hover card" data-category="prompting" data-reveal>
+            <span class="card__tag">/ Prompting · 101</span>
+            <div class="card__title">The Anatomy of a High-Signal Prompt</div>
+            <p>Role, context, constraint, format, examples. The five-part skeleton that turns vague requests into reliable outputs.</p>
+            <div class="card__meta"><span>12 min read</span><span>Beginner</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="prompting" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ Prompting · 102</span>
+            <div class="card__title">Chain-of-Thought, Demystified</div>
+            <p>Why "think step by step" works, when it backfires, and how to force structured reasoning without sounding like a robot.</p>
+            <div class="card__meta"><span>18 min read</span><span>Intermediate</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="prompting" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ Prompting · 201</span>
+            <div class="card__title">System Prompts as Operating Systems</div>
+            <p>Treat your system prompt like a kernel: versioned, documented, audited. A practical template included.</p>
+            <div class="card__meta"><span>22 min read</span><span>Advanced</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+
+          <!-- TOOLS -->
+          <article class="glass glass--hover card" data-category="tools" data-reveal>
+            <span class="card__tag">/ Tools · 101</span>
+            <div class="card__title">The 2026 Model Landscape</div>
+            <p>Frontier vs. open-weight vs. edge. A clear map of which model to call for which job — and which to ignore.</p>
+            <div class="card__meta"><span>15 min read</span><span>Beginner</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="tools" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ Tools · 102</span>
+            <div class="card__title">Local Models &amp; Sovereign Inference</div>
+            <p>Run a 7B model on your laptop. Why it matters for privacy, cost, and skill portability. Step-by-step install.</p>
+            <div class="card__meta"><span>20 min read</span><span>Intermediate</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="tools" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ Tools · 201</span>
+            <div class="card__title">Vector DBs Without the Hype</div>
+            <p>When you actually need RAG, when you don't, and the three production patterns that cover 90% of cases.</p>
+            <div class="card__meta"><span>25 min read</span><span>Advanced</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+
+          <!-- WORKFLOWS -->
+          <article class="glass glass--hover card" data-category="workflows" data-reveal>
+            <span class="card__tag">/ Workflows · 101</span>
+            <div class="card__title">The Draft → Edit → Polish Loop</div>
+            <p>The most leveraged writing workflow in 2026. Three model calls, one human in the middle, zero soul lost.</p>
+            <div class="card__meta"><span>14 min read</span><span>Beginner</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="workflows" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ Workflows · 102</span>
+            <div class="card__title">Multi-Agent Orchestration Patterns</div>
+            <p>Planner, executor, critic. How to split a complex task across specialized agents without losing the plot.</p>
+            <div class="card__meta"><span>24 min read</span><span>Intermediate</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="workflows" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ Workflows · 201</span>
+            <div class="card__title">Building a Personal CI/CD for Knowledge</div>
+            <p>Turn your reading, notes, and meetings into a self-updating knowledge graph. The workflow that compounds for years.</p>
+            <div class="card__meta"><span>30 min read</span><span>Advanced</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+
+          <!-- STRATEGY -->
+          <article class="glass glass--hover card" data-category="strategy" data-reveal>
+            <span class="card__tag">/ Strategy · 101</span>
+            <div class="card__title">Where AI Helps, Where AI Lies</div>
+            <p>A decision framework for which parts of your job to delegate to the model — and which to keep human by design.</p>
+            <div class="card__meta"><span>16 min read</span><span>Beginner</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="strategy" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ Strategy · 102</span>
+            <div class="card__title">The Leverage Audit</div>
+            <p>A 90-minute exercise to find the three highest-leverage AI interventions in your work. Includes the worksheet.</p>
+            <div class="card__meta"><span>19 min read</span><span>Intermediate</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+          <article class="glass glass--hover card" data-category="strategy" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ Strategy · 201</span>
+            <div class="card__title">Career Moats in the Cognitive Era</div>
+            <p>What still compounds when models write code, draft prose, and answer questions? A five-year career hedge.</p>
+            <div class="card__meta"><span>28 min read</span><span>Advanced</span></div>
+            <div class="card__arrow">→</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRACK SUMMARY ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-header center" data-reveal>
+          <div class="eyebrow">Track Map</div>
+          <h2>Four tracks. One operator.</h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="glass card" data-reveal>
+            <span class="card__tag">/ Prompting</span>
+            <div class="card__title">Speak to the machine.</div>
+            <p>The atomic skill. Everything else compounds on top of this.</p>
+          </div>
+          <div class="glass card" data-reveal data-reveal-delay="1">
+            <span class="card__tag">/ Tools</span>
+            <div class="card__title">Pick the right instrument.</div>
+            <p>Models, runtimes, vector stores. The hardware layer of the craft.</p>
+          </div>
+          <div class="glass card" data-reveal data-reveal-delay="2">
+            <span class="card__tag">/ Workflows</span>
+            <div class="card__title">Chain the steps.</div>
+            <p>Single prompts are toys. Workflows are the production unit.</p>
+          </div>
+          <div class="glass card" data-reveal data-reveal-delay="3">
+            <span class="card__tag">/ Strategy</span>
+            <div class="card__title">Choose the right fight.</div>
+            <p>The meta-skill. Where to aim the rest of the stack.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 3rem; text-align: center;" data-reveal>
+          <h2 style="margin-bottom: 1rem;">Grab the toolkit, then ship something.</h2>
+          <p class="lead" style="max-width: 620px; margin: 0 auto 2rem;">
+            Reading tutorials is the warm-up. The real work happens in the Lab.
+          </p>
+          <div class="hero__cta" style="justify-content: center;">
+            <a href="toolkit.html" class="btn btn--primary">Open The Toolkit <span class="arrow">→</span></a>
+            <a href="lab.html" class="btn btn--ghost">See The Lab <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__tagline">Innovate. Optimize. Elevate.</div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <img src="assets/useof.png" alt="USeOF Ai logo" />
+            <span class="nav__name">USeOF<span> Ai</span></span>
+          </div>
+          <p style="color: var(--c-text-mute); font-size: 0.9rem;">
+            A bio-neural hub for the Human + AI century. We build, teach, and defend the cognitive
+            infrastructure that lets ordinary people steer extraordinary intelligence toward the
+            common-good.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Network</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learn.html">Learn</a>
+          <a href="toolkit.html">Toolkit</a>
+        </div>
+        <div class="footer__col">
+          <h4>Engage</h4>
+          <a href="lab.html">Lab</a>
+          <a href="resources.html">Resources</a>
+          <a href="principles.html">Principles</a>
+          <a href="connect.html">Connect</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> USeOF Ai — Built for the common-good.</span>
+        <span>BIO-NEURAL INTERFACE v2.050 // STATUS: ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources — USeOF Ai / Prompt Packs · Templates · Frameworks</title>
+  <meta name="description" content="The USeOF Ai digital download bank: free prompt packs, templates, and frameworks for the Human + AI operator. Common-good licensed." />
+  <meta name="keywords" content="AI prompt packs, AI templates, AI frameworks, free AI resources, common good AI" />
+  <link rel="canonical" href="https://useof.ai/resources.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Resources — USeOF Ai" />
+  <meta property="og:description" content="Free prompt packs, templates, and frameworks. Common-good licensed." />
+  <meta property="og:image" content="assets/useof.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/useof.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="cosmic-canvas"></canvas>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="USeOF Ai home">
+        <img src="assets/useof.png" alt="USeOF Ai logo" class="nav__logo" />
+        <span class="nav__name">USeOF<span> Ai</span></span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learn.html">Learn</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="lab.html">Lab</a>
+        <a href="resources.html">Resources</a>
+        <a href="principles.html">Principles</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <div class="breadcrumb" data-reveal>
+            <a href="index.html">USeOF Ai</a> <span>/</span> Resources
+          </div>
+          <div class="eyebrow" data-reveal data-reveal-delay="1">Digital Bank · Common-Good Licensed</div>
+          <h1 data-reveal data-reveal-delay="2">The <span class="gradient-text">arsenal</span>.</h1>
+          <p class="page-hero__sub" data-reveal data-reveal-delay="3">
+            Prompt packs, templates, and frameworks — everything you need to operationalize what
+            you learned in the Hub. Free to download, free to remix, free to redistribute. The
+            only ask: keep the human in the loop.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FILTER BAR ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="filter-bar" data-filter-group data-filter-target="#resource-grid" data-reveal>
+          <button class="active" data-filter="all">All Resources</button>
+          <button data-filter="prompts">Prompt Packs</button>
+          <button data-filter="templates">Templates</button>
+          <button data-filter="frameworks">Frameworks</button>
+        </div>
+
+        <div class="grid grid-3" id="resource-grid">
+
+          <!-- PROMPT PACKS -->
+          <article class="glass glass--hover resource" data-category="prompts" data-reveal>
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM2 20h20" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 8h8M8 12h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.json · 48 prompts</span>
+            <div class="card__title">Common-Good Prompt Pack v2</div>
+            <p>Audited prompts for education, NGO, and civic-tech use cases. Every prompt peer-reviewed for safety, bias, and reversibility.</p>
+            <div class="resource__meta">
+              <span>v2.3 · 1.2 MB</span>
+              <a href="#" class="resource__dl" data-download="common-good-pack-v2">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="prompts" data-reveal data-reveal-delay="1">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM2 20h20" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 8h8M8 12h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.md · 32 prompts</span>
+            <div class="card__title">Writing Operator Pack</div>
+            <p>The draft → edit → polish loop, codified. Includes structural-edit, line-edit, and SEO prompts — all versioned and tested.</p>
+            <div class="resource__meta">
+              <span>v1.8 · 240 KB</span>
+              <a href="#" class="resource__dl" data-download="writing-operator-pack">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="prompts" data-reveal data-reveal-delay="2">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM2 20h20" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 8h8M8 12h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.json · 24 prompts</span>
+            <div class="card__title">Research Synthesis Pack</div>
+            <p>Multi-agent prompts for paper ingestion, claim extraction, and decision-grade summarization. Built for technical readers.</p>
+            <div class="resource__meta">
+              <span>v1.4 · 510 KB</span>
+              <a href="#" class="resource__dl" data-download="research-synthesis-pack">↓ Download</a>
+            </div>
+          </article>
+
+          <!-- TEMPLATES -->
+          <article class="glass glass--hover resource" data-category="templates" data-reveal>
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 8h8M8 12h8M8 16h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.docx · 6 pages</span>
+            <div class="card__title">AI Use-Case Brief Template</div>
+            <p>The one-page document we use to scope any Human + AI project before a single prompt is written. Saves weeks of misaligned builds.</p>
+            <div class="resource__meta">
+              <span>v3.1 · 88 KB</span>
+              <a href="#" class="resource__dl" data-download="use-case-brief">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="templates" data-reveal data-reveal-delay="1">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 8h8M8 12h8M8 16h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.md · workflow</span>
+            <div class="card__title">Personal CI/CD Workflow</div>
+            <p>The full config for the knowledge-graph pipeline that powers most of our essays. Plug-and-play with Obsidian or Tana.</p>
+            <div class="resource__meta">
+              <span>v2.0 · 12 KB</span>
+              <a href="#" class="resource__dl" data-download="personal-cicd-workflow">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="templates" data-reveal data-reveal-delay="2">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 8h8M8 12h8M8 16h5" stroke-linecap="round" /></svg>
+            </div>
+            <span class="resource__format">.notion · dup</span>
+            <div class="card__title">90-Minute Leverage Audit</div>
+            <p>The exact worksheet from the Learn Hub strategy track. Three exercises, one afternoon, a clear list of where AI should live in your work.</p>
+            <div class="resource__meta">
+              <span>v1.5 · Notion</span>
+              <a href="#" class="resource__dl" data-download="leverage-audit">↓ Duplicate</a>
+            </div>
+          </article>
+
+          <!-- FRAMEWORKS -->
+          <article class="glass glass--hover resource" data-category="frameworks" data-reveal>
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7z" stroke-linejoin="round" /><path d="M12 22V12M3 7l9 5 9-5" stroke-linejoin="round" /></svg>
+            </div>
+            <span class="resource__format">.pdf · 14 pages</span>
+            <div class="card__title">The L.E.V.E.R. Framework</div>
+            <p>Locate · Extract · Verify · Execute · Reflect. The five-stage model we use to decide where AI creates real leverage vs. just motion.</p>
+            <div class="resource__meta">
+              <span>v2.0 · 1.4 MB</span>
+              <a href="#" class="resource__dl" data-download="lever-framework">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="frameworks" data-reveal data-reveal-delay="1">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7z" stroke-linejoin="round" /><path d="M12 22V12M3 7l9 5 9-5" stroke-linejoin="round" /></svg>
+            </div>
+            <span class="resource__format">.pdf · 9 pages</span>
+            <div class="card__title">Human-in-the-Loop Decision Tree</div>
+            <p>When to delegate, when to collaborate, when to abstain. The decision tree behind every workflow we publish.</p>
+            <div class="resource__meta">
+              <span>v1.3 · 620 KB</span>
+              <a href="#" class="resource__dl" data-download="hitl-decision-tree">↓ Download</a>
+            </div>
+          </article>
+
+          <article class="glass glass--hover resource" data-category="frameworks" data-reveal data-reveal-delay="2">
+            <div class="resource__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7z" stroke-linejoin="round" /><path d="M12 22V12M3 7l9 5 9-5" stroke-linejoin="round" /></svg>
+            </div>
+            <span class="resource__format">.pdf · 22 pages</span>
+            <div class="card__title">Common-Good Audit Checklist</div>
+            <p>The 38-point checklist we run on every internal tool before it ships. Bias, privacy, reversibility, fallback, disclosure — all covered.</p>
+            <div class="resource__meta">
+              <span>v3.0 · 2.1 MB</span>
+              <a href="#" class="resource__dl" data-download="common-good-audit">↓ Download</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LICENSE NOTE ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 2.2rem;" data-reveal>
+          <div class="eyebrow">License</div>
+          <p style="margin-bottom: 0.6rem;">
+            All resources are released under a <strong>Common-Good License</strong>: free to use,
+            adapt, and redistribute for any non-exploitative purpose. Commercial use is allowed
+            for products and services that respect the <a href="principles.html" style="color: var(--c-blood-bright);">USeOF Ai principles</a>. Surveillance, manipulation, and weapons
+            work are explicitly excluded.
+          </p>
+          <p class="mono" style="font-size: 0.78rem; color: var(--c-text-faint); letter-spacing: 0.12em; text-transform: uppercase;">
+            License version 1.0 · Released 2026
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 3rem; text-align: center;" data-reveal>
+          <h2 style="margin-bottom: 1rem;">Got something worth sharing back?</h2>
+          <p class="lead" style="max-width: 620px; margin: 0 auto 2rem;">
+            If you remix a resource into something better, send it our way. The bank grows through
+            contribution, not extraction.
+          </p>
+          <div class="hero__cta" style="justify-content: center;">
+            <a href="connect.html" class="btn btn--primary">Contribute To The Bank <span class="arrow">→</span></a>
+            <a href="principles.html" class="btn btn--ghost">Read The License Terms <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__tagline">Innovate. Optimize. Elevate.</div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <img src="assets/useof.png" alt="USeOF Ai logo" />
+            <span class="nav__name">USeOF<span> Ai</span></span>
+          </div>
+          <p style="color: var(--c-text-mute); font-size: 0.9rem;">
+            A bio-neural hub for the Human + AI century. We build, teach, and defend the cognitive
+            infrastructure that lets ordinary people steer extraordinary intelligence toward the
+            common-good.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Network</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learn.html">Learn</a>
+          <a href="toolkit.html">Toolkit</a>
+        </div>
+        <div class="footer__col">
+          <h4>Engage</h4>
+          <a href="lab.html">Lab</a>
+          <a href="resources.html">Resources</a>
+          <a href="principles.html">Principles</a>
+          <a href="connect.html">Connect</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> USeOF Ai — Built for the common-good.</span>
+        <span>BIO-NEURAL INTERFACE v2.050 // STATUS: ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

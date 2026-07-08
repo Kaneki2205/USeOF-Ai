@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toolkit — USeOF Ai / 2026 AI Software Stack</title>
+  <meta name="description" content="The 2026 USeOF Ai toolkit: curated AI software for Work, Creators, Builders, and Everyday Life. No hype, no filler — just what ships." />
+  <meta name="keywords" content="AI tools 2026, AI software, AI for work, AI for creators, AI for builders, AI everyday" />
+  <link rel="canonical" href="https://useof.ai/toolkit.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Toolkit — USeOF Ai / 2026 AI Software Stack" />
+  <meta property="og:description" content="Curated AI software for Work · Creators · Builders · Everyday Life." />
+  <meta property="og:image" content="assets/useof.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/useof.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="cosmic-canvas"></canvas>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="USeOF Ai home">
+        <img src="assets/useof.png" alt="USeOF Ai logo" class="nav__logo" />
+        <span class="nav__name">USeOF<span> Ai</span></span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learn.html">Learn</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="lab.html">Lab</a>
+        <a href="resources.html">Resources</a>
+        <a href="principles.html">Principles</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <div class="breadcrumb" data-reveal>
+            <a href="index.html">USeOF Ai</a> <span>/</span> Toolkit
+          </div>
+          <div class="eyebrow" data-reveal data-reveal-delay="1">2026 Stack · Quarterly Audited</div>
+          <h1 data-reveal data-reveal-delay="2">The <span class="gradient-text">operating kit</span>.</h1>
+          <p class="page-hero__sub" data-reveal data-reveal-delay="3">
+            Not a list of every AI product on the market. A short, opinionated, common-good-biased
+            selection — the tools we actually use, organized by who you are and what you're trying
+            to ship.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUDIENCE TABS ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="audience-tabs" data-tabs data-tabs-target="#toolkit-panels" data-reveal>
+          <button class="active" data-tab="work">For Work</button>
+          <button data-tab="creators">For Creators</button>
+          <button data-tab="builders">For Builders</button>
+          <button data-tab="everyday">For Everyday Life</button>
+        </div>
+
+        <div id="toolkit-panels" data-reveal data-reveal-delay="1">
+          <!-- WORK -->
+          <div data-panel="work">
+            <div class="glass">
+              <div class="tool-row">
+                <div class="tool-row__icon">CF</div>
+                <div>
+                  <div class="tool-row__name">Claude for Work</div>
+                  <div class="tool-row__desc">Long-context reasoning, document analysis, and writing partner. The default "thinking room" for knowledge work.</div>
+                </div>
+                <div class="tool-row__tag">Reasoning</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">NO</div>
+                <div>
+                  <div class="tool-row__name">Notion AI</div>
+                  <div class="tool-row__desc">Embedded doc intelligence. Best for teams whose institutional memory lives in wikis.</div>
+                </div>
+                <div class="tool-row__tag">Knowledge</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">GR</div>
+                <div>
+                  <div class="tool-row__name">Granola</div>
+                  <div class="tool-row__desc">Local meeting transcription + AI notes. Private by default. The end of "let me send a recap."</div>
+                </div>
+                <div class="tool-row__tag">Meetings</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">SU</div>
+                <div>
+                  <div class="tool-row__name">Superhuman AI</div>
+                  <div class="tool-row__desc">Inbox triage, drafting, and search. Returns hours per week — if you treat the inbox as the bottleneck.</div>
+                </div>
+                <div class="tool-row__tag">Email</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">TR</div>
+                <div>
+                  <div class="tool-row__name">Tana + AI</div>
+                  <div class="tool-row__desc">Structured knowledge graph with model-powered capture. The closest thing to a "thinking spreadsheet."</div>
+                </div>
+                <div class="tool-row__tag">Knowledge</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CREATORS -->
+          <div data-panel="creators" style="display:none;">
+            <div class="glass">
+              <div class="tool-row">
+                <div class="tool-row__icon">MJ</div>
+                <div>
+                  <div class="tool-row__name">Midjourney v7</div>
+                  <div class="tool-row__desc">Image generation with cinematic control. Best when you need a look, not just a picture.</div>
+                </div>
+                <div class="tool-row__tag">Image</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">RX</div>
+                <div>
+                  <div class="tool-row__name">Runway Gen-4</div>
+                  <div class="tool-row__desc">Text-to-video with motion brush and keyframe control. Short-form video's new baseline.</div>
+                </div>
+                <div class="tool-row__tag">Video</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">SL</div>
+                <div>
+                  <div class="tool-row__name">ElevenLabs</div>
+                  <div class="tool-row__desc">Voice cloning and TTS. Use ethically — voice is identity. Disclose when synthesized.</div>
+                </div>
+                <div class="tool-row__tag">Audio</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">SUN</div>
+                <div>
+                  <div class="tool-row__name">Suno v5</div>
+                  <div class="tool-row__desc">Full-song generation from a prompt. Useful for sketches, demos, and royalty-free beds.</div>
+                </div>
+                <div class="tool-row__tag">Music</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">DC</div>
+                <div>
+                  <div class="tool-row__name">Descript</div>
+                  <div class="tool-row__desc">Edit video by editing the transcript. The fastest path from raw footage to published cut.</div>
+                </div>
+                <div class="tool-row__tag">Edit</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BUILDERS -->
+          <div data-panel="builders" style="display:none;">
+            <div class="glass">
+              <div class="tool-row">
+                <div class="tool-row__icon">CU</div>
+                <div>
+                  <div class="tool-row__name">Cursor</div>
+                  <div class="tool-row__desc">The AI-first code editor. Cmd-K refactor, agent mode, repo-wide context. Where most professional code now starts.</div>
+                </div>
+                <div class="tool-row__tag">IDE</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">VD</div>
+                <div>
+                  <div class="tool-row__name">v0 by Vercel</div>
+                  <div class="tool-row__desc">Prompt-to-component generation for Next.js. The fastest path from idea to deployed UI.</div>
+                </div>
+                <div class="tool-row__tag">Frontend</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">LA</div>
+                <div>
+                  <div class="tool-row__name">LangGraph</div>
+                  <div class="tool-row__desc">Stateful, multi-agent orchestration. When your workflow needs persistence, branching, and human checkpoints.</div>
+                </div>
+                <div class="tool-row__tag">Agents</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">PI</div>
+                <div>
+                  <div class="tool-row__name">Pinecone</div>
+                  <div class="tool-row__desc">Production vector database. The boring, reliable layer beneath most RAG systems.</div>
+                </div>
+                <div class="tool-row__tag">Vector DB</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">OA</div>
+                <div>
+                  <div class="tool-row__name">Ollama</div>
+                  <div class="tool-row__desc">Local model runtime. Run open-weights on your machine. Sovereign inference, no API bills.</div>
+                </div>
+                <div class="tool-row__tag">Local</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EVERYDAY -->
+          <div data-panel="everyday" style="display:none;">
+            <div class="glass">
+              <div class="tool-row">
+                <div class="tool-row__icon">CP</div>
+                <div>
+                  <div class="tool-row__name">ChatGPT App</div>
+                  <div class="tool-row__desc">Voice mode + vision. The "ask the room" tool. Still the most accessible entry point for non-technical users.</div>
+                </div>
+                <div class="tool-row__tag">General</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">PE</div>
+                <div>
+                  <div class="tool-row__name">Perplexity</div>
+                  <div class="tool-row__desc">Answer engine with citations. Replaces the "let me Google this" reflex — with sources you can verify.</div>
+                </div>
+                <div class="tool-row__tag">Search</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">OH</div>
+                <div>
+                  <div class="tool-row__name">Omi Pendant</div>
+                  <div class="tool-row__desc">Wearable ambient capture. Conversations → structured notes. Privacy-first; opt-in cloud.</div>
+                </div>
+                <div class="tool-row__tag">Capture</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">CA</div>
+                <div>
+                  <div class="tool-row__name">Cal AI</div>
+                  <div class="tool-row__desc">Photo-to-calorie logging. Imperfect but consistent — which is what habit-formation actually needs.</div>
+                </div>
+                <div class="tool-row__tag">Health</div>
+              </div>
+              <div class="tool-row">
+                <div class="tool-row__icon">CH</div>
+                <div>
+                  <div class="tool-row__name">Character Group Chats</div>
+                  <div class="tool-row__desc">Multi-persona AI rooms. Surprisingly useful for rehearsing hard conversations and brainstorming.</div>
+                </div>
+                <div class="tool-row__tag">Social</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DISCLOSURE ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 2.2rem;" data-reveal>
+          <div class="eyebrow">Editorial Disclosure</div>
+          <p style="margin-bottom: 0.6rem;">
+            This toolkit is opinionated, not exhaustive. We list what we use, what we pay for, and
+            what we'd recommend to a friend. No paid placements. No affiliate links. When a tool
+            conflicts with our <a href="principles.html" style="color: var(--c-blood-bright);">principles</a>, it does not appear here — regardless of popularity.
+          </p>
+          <p class="mono" style="font-size: 0.78rem; color: var(--c-text-faint); letter-spacing: 0.12em; text-transform: uppercase;">
+            Last audit: Q1 2026 · Next audit: Q2 2026
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass" style="padding: 3rem; text-align: center;" data-reveal>
+          <h2 style="margin-bottom: 1rem;">Tools are inert. Workflows make them move.</h2>
+          <p class="lead" style="max-width: 620px; margin: 0 auto 2rem;">
+            The Learn Hub has the patterns. The Lab has the proof. Pick your next move.
+          </p>
+          <div class="hero__cta" style="justify-content: center;">
+            <a href="learn.html" class="btn btn--primary">Learn The Workflows <span class="arrow">→</span></a>
+            <a href="lab.html" class="btn btn--ghost">Enter The Lab <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__tagline">Innovate. Optimize. Elevate.</div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <img src="assets/useof.png" alt="USeOF Ai logo" />
+            <span class="nav__name">USeOF<span> Ai</span></span>
+          </div>
+          <p style="color: var(--c-text-mute); font-size: 0.9rem;">
+            A bio-neural hub for the Human + AI century. We build, teach, and defend the cognitive
+            infrastructure that lets ordinary people steer extraordinary intelligence toward the
+            common-good.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Network</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learn.html">Learn</a>
+          <a href="toolkit.html">Toolkit</a>
+        </div>
+        <div class="footer__col">
+          <h4>Engage</h4>
+          <a href="lab.html">Lab</a>
+          <a href="resources.html">Resources</a>
+          <a href="principles.html">Principles</a>
+          <a href="connect.html">Connect</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> USeOF Ai — Built for the common-good.</span>
+        <span>BIO-NEURAL INTERFACE v2.050 // STATUS: ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
